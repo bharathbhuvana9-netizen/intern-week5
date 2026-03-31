@@ -1,0 +1,47 @@
+body{
+  font-family: Arial;
+  background:#5990d3;
+}
+
+.app{
+  width:400px;
+  margin:100px auto;
+  background:white;
+  padding:25px;
+  border-radius:8px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+  text-align:center;
+}
+
+.inputSection{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+input{
+  flex:1;
+  padding:8px;
+}
+
+button{
+  padding:8px 15px;
+  background:#2196f3;
+  border:none;
+  color:rgb(105, 100, 249);
+  border-radius:5px;
+}
+
+.taskBox{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:8px;
+  margin-top:10px;
+  border-bottom:1px solid #ddd;
+}
+
+.done{
+  text-decoration:line-through;
+  color:gray;
+}
